@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gamehub — Find a free game you'll love</title>
+  <meta name="description" content="Describe the game you want to play. Gamehub searches the web for a free game that matches.">
+  <meta name="theme-color" content="#000000">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#search" class="logo" aria-label="Gamehub home">
+      <span class="logo-mark" aria-hidden="true"></span>Gamehub
+    </a>
+    <a href="#faq" class="topbar-link">FAQ</a>
+  </header>
+
+  <main>
+
+    <!-- 1. Search -->
+    <section id="search" class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow">For gamers</p>
+        <h1>Describe it.<br>Play it free.</h1>
+        <p class="lead">Tell us the kind of game you're in the mood for, and we'll find one you can play for free.</p>
+
+        <form class="search" id="search-form" role="search" novalidate>
+          <label for="query" class="sr-only">Describe the game you want to play</label>
+          <input id="query" name="query" type="text" autocomplete="off"
+                 placeholder="e.g. relaxing farming game with friends">
+          <button type="submit" class="btn">Search</button>
+        </form>
+        <p class="hint" id="search-hint" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- 2. What it does -->
+    <section id="what" class="section">
+      <div class="container">
+        <p class="eyebrow">What it does</p>
+        <h2 class="reveal">Find your next game with a few words.</h2>
+        <p class="body reveal">Gamehub helps you find the game you'd like to play. Just type a short description of it, the genre, the mood, who you want to play with, and Gamehub does the looking for you.</p>
+      </div>
+    </section>
+
+    <!-- 3. How it works -->
+    <section id="how" class="section section-dark">
+      <div class="container">
+        <p class="eyebrow">How it works</p>
+        <h2 class="reveal">Three simple steps.</h2>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num">01</span>
+            <h3>You describe it</h3>
+            <p>Write a short description of the game you want, in your own words.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">02</span>
+            <h3>We search the web</h3>
+            <p>Gamehub takes your description and searches the web for games that match it.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">03</span>
+            <h3>You get free games</h3>
+            <p>The search looks for games that fit your description and are also free to play.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. Why trust me -->
+    <section id="why" class="section">
+      <div class="container">
+        <p class="eyebrow">Why trust me</p>
+        <blockquote class="statement reveal">
+          I love finding a really good video game and sharing it with my friends. Gamehub is that same habit, built so you can do it too.
+        </blockquote>
+        <p class="signature reveal">— The maker of Gamehub</p>
+      </div>
+    </section>
+
+    <!-- 5. FAQ -->
+    <section id="faq" class="section section-dark">
+      <div class="container">
+        <p class="eyebrow">FAQ</p>
+        <h2 class="reveal">Questions gamers ask.</h2>
+        <div class="faq">
+          <details class="reveal">
+            <summary>Does Gamehub cost anything?</summary>
+            <p>No. Gamehub is free to use. Type a description, press search, and that's it.</p>
+          </details>
+          <details class="reveal">
+            <summary>Will every game I find be completely free?</summary>
+            <p>Every search asks for free games, but some games are free to start and sell extras inside. Always check the game's official page before you download.</p>
+          </details>
+          <details class="reveal">
+            <summary>What should I type in the search box?</summary>
+            <p>Describe what you want to feel or do: the genre, the setting, solo or with friends, and your device. For example: "co-op survival game on PC with building".</p>
+          </details>
+          <details class="reveal">
+            <summary>Do I need to sign up or make an account?</summary>
+            <p>No. There's no account and no sign-up. Your search opens in a new tab so you can browse the results right away.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 6. Contact -->
+  <footer id="contact" class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <a class="footer-email" href="mailto:1234567809@gmail.com">1234567809@gmail.com</a>
+      </div>
+      <div class="footer-bottom">
+        <a href="#search" class="logo logo-small"><span class="logo-mark" aria-hidden="true"></span>Gamehub</a>
+        <p class="copyright">&copy; <span id="year"></span> Gamehub</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
